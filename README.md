@@ -7,11 +7,16 @@ This repository represents my journey in Computer Science, technology, and softw
 
 <h2>About Me</h2>
 
-- Name: M. Obaid-ur-Rehman
-- Field: Computer Science
-- University: University of Engineering and Technology (UET), Lahore
-- Department: Computer Science
-- Interests: Software Engineering, Web Development, Computer Networking, and Artificial Intelligence.
+<b>- Name:</b>
+M. Obaid-ur-Rehman
+<b>- Field:</b>
+Computer Science
+<b>- University:</b> 
+University of Engineering and Technology (UET), Lahore
+<b>- Department:</b>
+Computer Science
+<b>- Interests:</b>
+Software Engineering, Web Development, Computer Networking, and Artificial Intelligence.
 
 <h2>Technical Interests :</h2>
 
