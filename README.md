@@ -13,7 +13,7 @@ About Me
 - Department: Computer Science
 - Interests: Software Engineering, Web Development, Computer Networking, and Artificial Intelligence.
 
-Technical Interests
+Technical Interests:
 
 - Programming: C++, Data Structures and Algorithms, Object-Oriented Programming.
 - Web Development: HTML, CSS, JavaScript.
@@ -21,7 +21,7 @@ Technical Interests
 - Database Management: MySQL, SQL Server, Database Design.
 - Emerging Technologies: Artificial Intelligence, Modern Web Technologies, and Automation.
 
-My Objectives
+Objectives:
 
 - Develop practical and industry-relevant technical skills.
 - Build efficient, scalable, and meaningful software solutions.
@@ -30,7 +30,7 @@ My Objectives
 - Maintain a consistent record of learning and technical progress.
 - Collaborate, contribute, and grow within the developer community.
 
-Repository Contents
+Repository Contents:
 
 This repository may include:
 
@@ -42,7 +42,7 @@ This repository may include:
 - Academic projects and technical experiments.
 - Learning resources and documentation.
 
-My Philosophy
+My Philosophy:
 
 Learn Continuously. Build Intelligently. Innovate Creatively.
 
