@@ -1,11 +1,11 @@
 # Obaid-ur-Rehman_Portfolio
-Welcome to My GitHub Profile
+<h2>Welcome to My GitHub Profile</h2>
 
 I'm M. Obaid-ur-Rehman, a Computer Science student at the University of Engineering and Technology (UET), Lahore.
 
 This repository represents my journey in Computer Science, technology, and software development. It serves as a professional space to document my learning, showcase technical projects, share practical implementations, and explore innovative ideas through programming and modern technologies.
 
-About Me
+<h2>About Me</h2>
 
 - Name: M. Obaid-ur-Rehman
 - Field: Computer Science
@@ -13,7 +13,7 @@ About Me
 - Department: Computer Science
 - Interests: Software Engineering, Web Development, Computer Networking, and Artificial Intelligence.
 
-Technical Interests :
+<h2>Technical Interests :</h2>
 
 - Programming: C++, Data Structures and Algorithms, Object-Oriented Programming.
 - Web Development: HTML, CSS, JavaScript.
@@ -21,7 +21,7 @@ Technical Interests :
 - Database Management: MySQL, SQL Server, Database Design.
 - Emerging Technologies: Artificial Intelligence, Modern Web Technologies, and Automation.
 
-Objectives :
+<h2>Objectives :</h2>
 
 - Develop practical and industry-relevant technical skills.
 - Build efficient, scalable, and meaningful software solutions.
@@ -30,7 +30,7 @@ Objectives :
 - Maintain a consistent record of learning and technical progress.
 - Collaborate, contribute, and grow within the developer community.
 
-Repository Contents :
+<h2>Repository Contents :</h2>
 
 This repository may include:
 
@@ -42,7 +42,7 @@ This repository may include:
 - Academic projects and technical experiments.
 - Learning resources and documentation.
 
-My Philosophy :
+<h2>My Philosophy :</h2>
 
 Learn Continuously. Build Intelligently. Innovate Creatively.
 
@@ -50,6 +50,6 @@ I believe that technology is not just about writing code; it is about solving pr
 
 ---
 
-M. Obaid-ur-Rehman
+<h3>M. Obaid-ur-Rehman<br>
 Computer Science Student | UET Lahore
-Aspiring Software Developer | Technology Enthusiast
+Aspiring Software Developer | Technology Enthusiast</h3>
